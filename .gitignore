@@ -1,0 +1,34 @@
+# OS / editor cruft
+.DS_Store
+Thumbs.db
+*.swp
+*~
+.idea/
+.vscode/
+
+# Temp / lock files
+*.tmp
+*.log
+~$*.docx
+~$*.pptx
+.~lock.*#
+
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+env/
+
+# Node
+node_modules/
+
+# Sensitive / client-confidential data — never commit raw client archives,
+# intake submissions, credentials, or environment secrets
+*.env
+.env*
+secrets.*
+credentials.*
+*_Archive_*/
+Uploads/
+*.csv
